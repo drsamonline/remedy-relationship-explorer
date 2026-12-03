@@ -4,6 +4,12 @@
 
 # Remedy Relationship Explorer
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="remedy-relationship-explorer — An offline single-file explorer for homeopathic remedy relationships, built from public-domain materia medicas (Boericke 1927, Clarke 1900, Hering 1879)." width="100%">
+</p>
+<!-- visual:end -->
+
 <!-- shot:start -->
 
 ![Screenshot](docs/shot.png)
@@ -167,6 +173,5 @@ This repo is a **Forge** app and adopts the shared kits.
 
   - `https://github.com/drsamonline/remedy-relationship-explorer/releases/latest/download/remedy-relationship-explorer-portable.exe`
   - `https://github.com/drsamonline/remedy-relationship-explorer/releases/latest/download/remedy-relationship-explorer.apk`
-
 
 Built with [Forge](https://github.com/drsamonline/forge) by Dr Sohil Momin.
