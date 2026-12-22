@@ -175,3 +175,10 @@ This repo is a **Forge** app and adopts the shared kits.
   - `https://github.com/drsamonline/remedy-relationship-explorer/releases/latest/download/remedy-relationship-explorer.apk`
 
 Built with [Forge](https://github.com/drsamonline/forge) by Dr Sohil Momin.
+
+## Tests
+
+```
+node test-node.js
+0 passed, 1 failed
+```
