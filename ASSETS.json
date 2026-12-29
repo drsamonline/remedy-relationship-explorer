@@ -84,6 +84,20 @@
       "licence": "own",
       "author": "Dr Sohil Momin",
       "note": "an icon or image this project ships"
+    },
+    {
+      "path": "docs/assets/support-portrait.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "the support portrait, the same one every app in the fleet carries"
+    },
+    {
+      "path": "docs/assets/upi-qr.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "the UPI QR, the same one every app in the fleet carries"
     }
   ]
 }

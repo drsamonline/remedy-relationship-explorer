@@ -180,5 +180,5 @@ Built with [Forge](https://github.com/drsamonline/forge) by Dr Sohil Momin.
 
 ```
 node test-node.js
-0 passed, 1 failed
+24 passed, 0 failed
 ```
