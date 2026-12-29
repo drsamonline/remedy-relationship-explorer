@@ -98,6 +98,41 @@
       "licence": "own",
       "author": "Dr Sohil Momin",
       "note": "the UPI QR, the same one every app in the fleet carries"
+    },
+    {
+      "path": "docs/assets/badge-remedies.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "drawn locally by badge-kit, no image service"
+    },
+    {
+      "path": "docs/assets/badge-relationships.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "drawn locally by badge-kit, no image service"
+    },
+    {
+      "path": "docs/assets/badge-sources.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "drawn locally by badge-kit, no image service"
+    },
+    {
+      "path": "docs/assets/badge-offline.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "drawn locally by badge-kit, no image service"
+    },
+    {
+      "path": "docs/assets/badge-backend.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "drawn locally by badge-kit, no image service"
     }
   ]
 }
