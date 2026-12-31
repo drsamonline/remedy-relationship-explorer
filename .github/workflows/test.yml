@@ -51,6 +51,8 @@ jobs:
           node-version: "20"
       - name: Install happy-dom, which the page suites need
         run: npm i --no-save happy-dom
+      - name: Every file the page loads is in the worker's cache list
+        run: node tools/check-sw.mjs
       - name: The five checks, pinned to gate-kit's canonical commit
         run: |
           git clone --quiet https://github.com/drsamonline/gate-kit /tmp/gate-kit
